@@ -38,9 +38,9 @@ Step 2. Synthetic Generation (DGAN)
    - If DGAN is not used, an ARMA(p, q) surrogate can be simulated.
 
 Step 3. Soft-DTW Alignment
-   - Use Soft-DTW to align real and synthetic sequences.
-   - Obtain the expected mapping φ(i) and aligned synthetic sequence.
-   - Apply Savitzky–Golay smoothing for stable monotonic mapping.
+- Use Soft-DTW to align the synthetic sequence onto the real sequence’s timeline.
+- Compute the expected mapping φ(i) from (real, synthetic) and produce the aligned synthetic series.
+- Smooth φ(i) with a Savitzky–Golay filter to ensure a stable, monotonic mapping.
 
 Step 4. Statistical Evaluation
    - Distributional Analysis (Histogram + KDE)
