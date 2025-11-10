@@ -1,0 +1,7 @@
+{
+  "model": "DGAN",
+  "generator_learning_rate": 0.0002,
+  "discriminator_learning_rate": 0.0002,
+  "batch_size": 64,
+  "epochs": 5
+}

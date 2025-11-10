@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+statsmodels
+tslearn
+matplotlib
+gretel-synthetics
